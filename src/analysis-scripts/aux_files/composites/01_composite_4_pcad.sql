@@ -34,6 +34,7 @@ from (
                                 and sex_cd = '1' then true
                                 when result_determination_cd::float < 12
                                 and sex_cd = '2' then true
+                                when sex_cd not in ('1', '2') then null
                                 else false
                             end as anemic_oms
                         from (
