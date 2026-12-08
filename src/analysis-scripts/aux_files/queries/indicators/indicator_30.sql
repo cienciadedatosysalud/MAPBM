@@ -32,7 +32,7 @@ transfundidos as (
 select * from denominador a 
 left join (select *
         from transfusion_view
-        where transf_administered_bl
+        where transf_administered_bl and transftype_cd = 'B05AX01'
     
 ) b 
 on a.patient_id = b.patient_id and transf_dt between admission_dt and discharge_dt 

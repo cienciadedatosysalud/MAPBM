@@ -8,7 +8,7 @@ with transfusiones as (
             from (
                     select *
                     from transfusion_view
-                    where transf_administered_bl is true
+                    where transf_administered_bl is true and transftype_cd = 'B05AX01'
                 )
         )
 ),
