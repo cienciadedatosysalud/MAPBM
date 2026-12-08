@@ -157,7 +157,6 @@ from (
             and a.dispensation_dt = b.dispensation_dt
             and a.cohort = b.cohort
     )
-where result_determination_pre_intervencion::FLOAT - result_determination_pre_tratamiento::FLOAT >= 1
 group by cohort,
     category_cohort,
     month_year;
