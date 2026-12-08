@@ -61,7 +61,7 @@ select
 	coalesce(a.month_year, b.month_year) as month_year ,
 	coalesce(total_exitus, 0) as total_exitus ,
 	total_pacientes,
-	round(coalesce(total_exitus, 0)* 100.0 / total_pacientes) as result,
+	round(coalesce(total_exitus, 0)* 100.0 / total_pacientes, 2) as result,
 	total_pacientes as n_elegibles
 from
 	(
