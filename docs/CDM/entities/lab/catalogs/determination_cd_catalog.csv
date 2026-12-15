@@ -8,7 +8,7 @@ crp|C reactive protein (mg/dL) (intervalo de referencia <1)|30522-7|C reactive p
 b12|Cobalamin (pg/mL)|2132-9|Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma
 fol|Folic acid seric (ng/mL)|2284-8|Folate [Mass/volume] in Serum or Plasma
 tsi|Transferrin Saturation Index (%)|2502-3|Iron saturation [Mass Fraction] in Serum or Plasma
-fib|Fibrinogen (g/L)|30226-5|Fibrin+Fibrinogen fragments [Mass/volume] in Platelet poor plasma (ug/mL)
+fib|Fibrinogen (g/L)|3255-7|Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay
 plat|Platelets (x10^9/L)|777-3|Platelets [#/volume] in Blood by Automated count
 viiif|VIII factor (Método cromogenico plasma: % [65.00-135.00])|49865-9|Coagulation factor VIII activity actual/normal in Platelet poor plasma by Chromogenic method
 p_time|Prothrombin time (INR)|6301-6|INR in Platelet poor plasma by Coagulation assay

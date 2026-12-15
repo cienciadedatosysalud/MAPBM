@@ -61,13 +61,13 @@ from (
                     h_amb_drug_cd as drug_cd,
                     h_amb_dispensation_dt as dispensation_dt
                 from hosp_amb_pharmacy_view
-                where h_amb_drug_cd LIKE ('B02B%')
+                where h_amb_drug_cd LIKE ('B02BB%')
                 union all
                 select patient_id,
                     h_drug_cd as drug_cd,
                     h_dispensation_dt as dispensation_dt
                 from hosp_pharmacy_view
-                where h_drug_cd LIKE ('B02B%')
+                where h_drug_cd LIKE ('B02BB%')
             ) b on a.patient_id = b.patient_id
             and dispensation_dt between admission_dt and discharge_dt
     )
