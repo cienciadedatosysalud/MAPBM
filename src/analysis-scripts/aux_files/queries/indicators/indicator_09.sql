@@ -28,7 +28,7 @@ from (
                             category_cohort,
                             month_year
                         from cirugia_programada_cohort
-                        where anemic_oms
+                        where anemic_13
                     ) a
                     left join (
                         select *
