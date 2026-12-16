@@ -39,7 +39,7 @@ create or replace view composite_8 as with denominador as (
                         from (
                                 select *
                                 from transfusion_view
-                                where transf_administered_bl
+                                where transf_administered_bl and transftype_cd = 'B05AX01'
                             ) a
                             left join (
                                 select patient_id,
