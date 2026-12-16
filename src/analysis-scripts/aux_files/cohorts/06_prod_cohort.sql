@@ -26,7 +26,7 @@ create or replace table prod_cohort as with proc_inclusion_df as (
         select patient_id,
             episode_id,
             coalesce(
-                coalesce(end_intervention_dt, start_intervention_dt,admission_dt),
+                coalesce(start_intervention_dt, end_intervention_dt,admission_dt),
                 discharge_dt
             ) as intervention_dt
         from episode_view a,
